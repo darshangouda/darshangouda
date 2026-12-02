@@ -33,6 +33,7 @@ An AI storytelling platform where users write stories and get **AI-generated ill
 ### 🧘 Sri Chakra Tratak
 A dedicated meditation web application designed for **Sri Chakra Tratak** practice, featuring customizable colors, speed controls, and guided visual focus. Built as a lightweight, browser-based experience with React and Vite.  
 🌐 [Sri Chakra Tratak](https://tratak.ai.studio)
+
 ---
 
 ## ⚡ Fun Facts
