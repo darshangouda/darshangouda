@@ -34,6 +34,10 @@ An AI storytelling platform where users write stories and get **AI-generated ill
 A dedicated meditation web application designed for **Sri Chakra Tratak** practice, featuring customizable colors, speed controls, and guided visual focus. Built as a lightweight, browser-based experience with React and Vite.  
 🌐 [Sri Chakra Tratak](https://tratak.ai.studio)
 
+### 🎲 Bingo App
+An interactive multiplayer **Bingo** web application featuring real-time number calling, automated card generation, and win detection. Built with a responsive React frontend and a Java Spring Boot backend.  
+💻 [Bingo-App](https://github.com/darshangouda/Bingo-App)
+
 ---
 
 ## ⚡ Fun Facts
