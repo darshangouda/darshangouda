@@ -30,6 +30,9 @@ LeetCode algorithm and data structure solutions written entirely with **Java Str
 An AI storytelling platform where users write stories and get **AI-generated illustrations** through the OpenAI API. Built with a React + Bootstrap frontend and a Spring Boot backend with JWT authentication, Spring Data JPA, and PostgreSQL.  
 💻 [StoryTale](https://github.com/darshangouda/StoryTale)
 
+### 🧘 Sri Chakra Tratak
+A dedicated meditation web application designed for **Sri Chakra Tratak** practice, featuring customizable colors, speed controls, and guided visual focus. Built as a lightweight, browser-based experience with React and Vite.  
+🌐 [Sri Chakra Tratak](https://tratak.ai.studio)
 ---
 
 ## ⚡ Fun Facts
