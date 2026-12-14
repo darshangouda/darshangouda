@@ -18,6 +18,10 @@ I love building clean, scalable systems, exploring AI, and diving into astrology
 
 ## 🌟 Projects I’m Proud Of  
 
+### ⚡ FaultForecast: Spring Boot Resilience Simulator (Prototype)
+A browser-based simulator for **Spring Boot + Resilience4j** that shows how `@Retry`, `@CircuitBreaker`, `@RateLimiter`, `@TimeLimiter`, `@Bulkhead`, `@Async` and `@Cacheable` behave **before** an outage. A virtual-clock engine fast-forwards **1,000,000+ simulated requests in seconds** under healthy, slow, burst and outage scenarios, with configurable AOP ordering, UML activity, fallback and sequence-timing diagrams, and a plain-English SLA questionnaire that generates a starter Java + `application.yml`. Reports export to HTML/PDF. This is an approximated model for planning and learning, so validate final configs with real load tests.  
+🚀 [Live demo](https://faultforecast.ai.studio/)
+
 ### 🔢 Direct Base-to-Base Conversion Algorithm
 Published research with a C++ implementation. It converts numbers **directly between any bases from 2 to 62**, with no intermediate decimal step, keeping **exact precision for both integer and fractional parts** using array-based integer arithmetic. Converts a 100,000-digit decimal number to hex in about 4 seconds.  
 💻 [Source code](https://github.com/darshangouda/BaseConversionAlgorithm) · 📄 [Paper (DOI 10.5281/zenodo.17790079)](https://doi.org/10.5281/zenodo.17790079)
