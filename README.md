@@ -8,7 +8,7 @@ I love building clean, scalable systems, exploring AI, and diving into astrology
 ---
 
 ## 🚀 About Me
-- 🔹 **Backend Wizard:** Java 11, Spring Boot 3, Spring Framework 6, Data JPA  
+- 🔹 **Backend Wizard:** Java, Spring Boot, Spring Framework,Data JPA  
 - 🔹 **Database Enthusiast:** MySQL, PostgreSQL  
 - 🔹 **Problem Solver:** From microservices to complex algorithms  
 - 🔹 **AI Explorer:** Certified in AI-900 (Azure AI Fundamentals)  
